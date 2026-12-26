@@ -1,0 +1,54 @@
+{
+ "coco_ap": [
+  {
+   "model": "trained best.pt (5k, 500 ep)",
+   "head": "one2one, NMS-free",
+   "COCO AP50": 0.2385,
+   "COCO AP50-95": 0.1499
+  },
+  {
+   "model": "trained best.pt (5k, 500 ep)",
+   "head": "one2many + NMS",
+   "COCO AP50": 0.255,
+   "COCO AP50-95": 0.1595
+  },
+  {
+   "model": "official yolov10n.pt",
+   "head": "one2one, NMS-free",
+   "COCO AP50": 0.5356,
+   "COCO AP50-95": 0.3842
+  },
+  {
+   "model": "official yolov10n.pt",
+   "head": "one2many + NMS",
+   "COCO AP50": 0.55,
+   "COCO AP50-95": 0.3944
+  }
+ ],
+ "latency_ms": [
+  {
+   "model": "trained best.pt (5k, 500 ep)",
+   "NMS-free (ms/img)": 6.16,
+   "o2m forward (ms/img)": 5.87,
+   "o2m + NMS (ms/img)": 6.51,
+   "NMS share (ms)": 0.64
+  },
+  {
+   "model": "official yolov10n.pt",
+   "NMS-free (ms/img)": 6.15,
+   "o2m forward (ms/img)": 5.88,
+   "o2m + NMS (ms/img)": 6.53,
+   "NMS share (ms)": 0.66
+  }
+ ],
+ "onnx": {
+  "output_shape": [
+   1,
+   300,
+   6
+  ],
+  "max_box_diff_px": 0.00015,
+  "max_score_diff": 1.4e-05,
+  "label_agreement": 1.0
+ }
+}

@@ -1,0 +1,7 @@
+model,"params (M, deploy)",GFLOPs (deploy),"latency (ms/img, CUDA graph)"
+"base (YOLOv8 cls head, Conv downsample, C2f)",3.15,8.7,1.27
++cls (lightweight cls head),2.72,7.0,1.2
++downs (SCDown),2.26,6.7,1.2
+"+block (CIB, 3x3)",2.04,6.5,1.2
++L.k. (7x7 RepVGGDW in CIB),2.05,6.5,1.21
++PSA  (= YOLOv10-N),2.3,6.7,1.27

@@ -1,0 +1,6 @@
+model,P3 mean,P4 mean,P5 mean
+official YOLOv10-N (118k imgs),0.8239,0.286,0.1843
+ours: full (5k imgs),0.307,0.2299,0.2514
+ours: o2o_only (5k imgs),0.4044,0.2321,0.2221
+ours: o2m_only (5k imgs),0.3436,0.2441,0.2532
+ours: no_psa (5k imgs),0.3243,0.2454,0.2672

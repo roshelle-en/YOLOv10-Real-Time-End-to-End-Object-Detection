@@ -1,0 +1,5 @@
+variant,COCO AP50,COCO AP50-95,Δ AP50-95 vs full
+"full (dual assignment, PSA)",0.2385,0.1499,0.0
+o2o_only (NMS-free),0.2359,0.1479,-0.002
+o2m_only (+ NMS),0.2556,0.1604,0.0105
+no_psa,0.2369,0.1489,-0.001

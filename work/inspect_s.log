@@ -1,0 +1,38 @@
+YOLOv10s summary (fused): 293 layers, 8096880 parameters, 8045664 gradients, 24.8 GFLOPs
+
+--- layers ---
+  0  from=-1         Conv       params=       896
+  1  from=-1         Conv       params=    18,496
+  2  from=-1         C2f        params=    28,864
+  3  from=-1         Conv       params=    73,856
+  4  from=-1         C2f        params=   197,120
+  5  from=-1         SCDown     params=    35,584
+  6  from=-1         C2f        params=   787,456
+  7  from=-1         SCDown     params=   136,704
+  8  from=-1         C2fCIB     params=   950,016
+  9  from=-1         SPPF       params=   656,128
+ 10  from=-1         PSA        params=   988,160
+ 11  from=-1         Upsample   params=         0
+ 12  from=[-1, 6]    Concat     params=         0
+ 13  from=-1         C2f        params=   590,592
+ 14  from=-1         Upsample   params=         0
+ 15  from=[-1, 4]    Concat     params=         0
+ 16  from=-1         C2f        params=   147,840
+ 17  from=-1         Conv       params=   147,584
+ 18  from=[-1, 13]   Concat     params=         0
+ 19  from=-1         C2f        params=   492,288
+ 20  from=-1         SCDown     params=    68,352
+ 21  from=[-1, 10]   Concat     params=         0
+ 22  from=-1         C2fCIB     params= 1,081,088
+ 23  from=[16, 19, 22] v10Detect  params= 1,695,856
+
+--- params ---
+total (what yolo val prints) : 8,096,880
+one-to-many head (cv2+cv3)   : 847,920
+one-to-one head              : 847,920
+total without one-to-many    : 7,248,960  (7.25 M)
+
+--- GFLOPs @640 (conv layers only, 2 x MACs) ---
+everything                    : 24.78
+one-to-many head              : 3.20
+without one-to-many head      : 21.58

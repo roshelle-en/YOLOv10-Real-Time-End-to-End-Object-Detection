@@ -1,0 +1,17 @@
+# sshfs mount of the remote storage server (datasets + full training runs) — never commit
+aberdeen/
+
+# downloaded / large artifacts
+*.pt
+!results/**/weights/best.pt
+*.zip
+
+# logs and runtime files
+work_v10/*.log
+work_v10/*.pid
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+!results/yolov10n_5k_500ep_3090/weights/last.pt
